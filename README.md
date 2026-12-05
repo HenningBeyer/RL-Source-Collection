@@ -76,6 +76,10 @@ Some initial areas to begin with are:
 - RL and MARL algorithms
 - Computational aspects of RL and MARL
 
+## License
+
+This curated list is licensed under the **MIT License** — see [`LICENSE`](LICENSE) for details.
+
 
 
 
